@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "atualizado": "2026-12-15T23:19:20-03:00",
+ "atualizado": "2026-12-15T23:20:31-03:00",
  "ofertas": [
   {
    "id": "1797377272-e569b3",
@@ -16,6 +16,24 @@
    "foto": "https://http2.mlstatic.com/D_NQ_NP_882194-MLA109667569006_042026-O.webp",
    "obs": "",
    "quando": "2026-12-15T20:27:52-03:00",
+   "expira": "2026-12-16T00:00:00-03:00",
+   "manter": false,
+   "esgotada": false
+  },
+  {
+   "id": "1797376072-4f3768",
+   "loja": "ml",
+   "titulo": "Celular Motorola Moto G06 128gb 4gb Ram Orange Laranja",
+   "titulo_curto": "Motorola Moto G06 128GB 4GB RAM",
+   "preco": 798.3,
+   "de": 1699.0,
+   "pix": true,
+   "cupons": [],
+   "link": "https://meli.la/1DtEGzk",
+   "link_cupom": "",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_849630-MLA120228470163_102026-O.webp",
+   "obs": "",
+   "quando": "2026-12-15T20:07:52-03:00",
    "expira": "2026-12-16T00:00:00-03:00",
    "manter": false,
    "esgotada": false
