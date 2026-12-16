@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "atualizado": "2026-12-15T23:20:49-03:00",
+ "atualizado": "2026-12-15T23:21:22-03:00",
  "ofertas": [
   {
    "id": "1797377272-e569b3",
@@ -35,6 +35,24 @@
    "foto": "https://http2.mlstatic.com/D_NQ_NP_849630-MLA120228470163_102026-O.webp",
    "obs": "",
    "quando": "2026-12-15T20:07:52-03:00",
+   "expira": "2026-12-16T00:00:00-03:00",
+   "manter": false,
+   "esgotada": false
+  },
+  {
+   "id": "1797370897-7a23b2",
+   "loja": "ml",
+   "titulo": "Celular Samsung Galaxy A08 128GB, 4GB RAM, 6.000mAh - Azul Escuro",
+   "titulo_curto": "Samsung Galaxy A08 128GB 4GB RAM",
+   "preco": 814.04,
+   "de": 1399.0,
+   "pix": true,
+   "cupons": [],
+   "link": "https://meli.la/2Af9vip",
+   "link_cupom": "",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_656623-MLA117434374539_092026-O.webp",
+   "obs": "",
+   "quando": "2026-12-15T18:41:37-03:00",
    "expira": "2026-12-16T00:00:00-03:00",
    "manter": false,
    "esgotada": false
