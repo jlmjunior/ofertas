@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "atualizado": "2026-12-16T00:17:19-03:00",
+ "atualizado": "2026-12-16T00:17:29-03:00",
  "ofertas": [
   {
    "id": "1797377272-e569b3",
@@ -17,7 +17,7 @@
    "obs": "",
    "quando": "2026-12-15T20:27:52-03:00",
    "expira": "2026-12-17T00:00:00-03:00",
-   "manter": false,
+   "manter": true,
    "esgotada": false,
    "de_oculto": 3499.0,
    "editado": true
